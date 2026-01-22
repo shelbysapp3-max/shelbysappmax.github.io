@@ -1,0 +1,122 @@
+body {
+	background-color: DarkSeaGreen;
+}
+
+h1 {
+	color: DarkGreen;
+	text-align: center;
+	font-size: 75px;
+}
+
+img {
+	display: block;
+	margin: auto;
+}
+
+h2 {
+	color: DarkGreen;
+	text-align: center;
+	font-size: 50px;
+}
+
+ul {
+	color: SaddleBrown;
+	font-size: 25px;
+	font-weight: bold;
+	margin-left: 15%;
+}
+
+h3 {
+	color:DarkGreen;
+	text-align: center;
+	font-size: 50px;
+}
+
+p1 {
+	color: SaddleBrown;
+	font-size: 25px;
+	font-weight: bold;
+	margin-left: 45%;
+}
+
+#photo2 {
+	display: block;
+	margin-left: 0;
+	margin-right: auto;
+	padding-left: 300px;
+}
+
+#photo3 {
+	display: block;
+	margin-left: 0;
+	margin-right: auto;
+	padding-left: 900px;
+}
+
+hr {
+	height: 3px;
+	width: 250px;
+	background-color: DarkGreen;
+	border: none;
+}
+
+p2 {
+	color: SaddleBrown;
+	font-size: 25px;
+	font-weight: bold;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+p3 {
+	color: SaddleBrown;
+	font-size: 25px;
+	font-weight: bold;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+p4 {
+	color:SaddleBrown;
+	font-size: 20px;
+	font-weight: bold;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+ol {
+	color: DarkGreen;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+a:link {
+	color: DarkGreen;
+	backround-color: transparent;
+	text-decoration: none;
+}
+a:visited {
+	color: DarkGreen;
+	background-color: transparent;
+	text-decoration: none;
+}
+a:hover {
+	color: SaddleBrown;
+	backround-color: transparent;
+	text-decoration: underline;
+}
+a:active {
+	color: SaddleBrown;
+	background-color: transparent;
+	text-decoration: underline;
+}
+
+
+
+
+
+
+
